@@ -18,17 +18,17 @@ export const productSections: ProductSection[] = [
     description:
       "Launch branded prepaid and debit programs with configurable limits, card art, fulfillment workflows, and processor-ready APIs.",
     href: "/products/custom-card-programs",
-    cta: "Explore card programs",
+    cta: "Explore Card Programs",
     scene: "cards"
   },
   {
     id: "donations",
-    eyebrow: "Custom Donation Platforms",
+    eyebrow: "Custom Donation Platform",
     title: "Donations with Impact.",
     description:
       "Support recurring gifts, campaign pages, and donor-friendly checkout with reporting that keeps finance and fundraising aligned.",
-    href: "/products/custom-donation-platforms",
-    cta: "Explore donation platforms",
+    href: "/products/custom-donation-platform",
+    cta: "Explore Donation Platform",
     scene: "donations"
   },
   {
@@ -43,12 +43,12 @@ export const productSections: ProductSection[] = [
   },
   {
     id: "pos-reporting",
-    eyebrow: "POS & Reporting Systems",
+    eyebrow: "Complete Point of Sale Systems",
     title: "Compliance-ready reporting and operational intelligence.",
     description:
-      "Connect in-store activity to dashboards, CTR workflows, reconciliation views, and exception queues for cannabis, C-stores, and regulated operators.",
-    href: "/products/pos-reporting-systems",
-    cta: "Explore POS & reporting",
+      "POS solutions for cannabis, retail, compliance workflows, and CTR reporting.",
+    href: "/products/complete-point-of-sale-systems",
+    cta: "Explore POS Systems",
     scene: "pos"
   }
 ];

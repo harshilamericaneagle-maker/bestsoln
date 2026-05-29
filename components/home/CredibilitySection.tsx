@@ -1,30 +1,30 @@
 "use client";
 
-import { BarChart3, Scale, ShieldCheck, Wallet } from "lucide-react";
+import { BarChart3, Scale, ShieldCheck, Wallet, Layers } from "lucide-react";
 import { SectionWave } from "@/components/best/SectionWave";
 import { bandContentPad, bandContentWrap, bandLight, bandSectionBase, bandTopPad } from "@/components/best/section-band";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 
 const cards = [
   {
-    icon: ShieldCheck,
-    title: "Regulatory-first infrastructure",
-    copy: "Built with PCI, KYC, AML, and risk governance in mind at the core to support compliant financial systems in every offering."
-  },
-  {
     icon: Wallet,
-    title: "Modern payment ecosystem expertise",
-    copy: "Seamless support for cards, wallets, and payment platforms."
+    title: "Payment Experience",
+    copy: "Experience across card programs, wallet concepts, donation platforms, POS systems, and payment operations."
   },
   {
     icon: Scale,
-    title: "Scalable fintech operations",
-    copy: "Flexible infrastructure designed to grow with transaction volume, customer demand, and evolving market needs."
+    title: "Compliance-Minded Structure",
+    copy: "Support for reporting visibility, risk awareness, and operational control."
+  },
+  {
+    icon: Layers,
+    title: "Reliable Ecosystem Workflow",
+    copy: "Connected processes for card activation, payment movement, and program support."
   },
   {
     icon: BarChart3,
-    title: "Intelligent insights & automation",
-    copy: "Real-time reporting, reconciliation, and monitoring that empower faster decisions."
+    title: "Reporting Visibility",
+    copy: "Clear operational views for transactions, donors, customers, and program activity."
   }
 ];
 
@@ -33,8 +33,10 @@ export function CredibilitySection() {
     <section className={`${bandSectionBase} ${bandLight} pb-0 ${bandTopPad}`}>
       <div className={`${bandContentWrap} ${bandContentPad}`}>
         <ScrollReveal className="max-w-3xl">
-          <p className="text-sm font-black uppercase tracking-[0.18em] text-violet">Trust & Innovation</p>
-          <h2 className="mt-4 heading-section text-balance">Fintech solutions built for speed, security, and scale.</h2>
+          <h2 className="mt-4 heading-section text-balance">Built for reliable payment programs and compliance-minded operations.</h2>
+          <p className="mt-5 text-body sm:text-lg">
+            BEST brings structure, visibility, and payment experience to programs that need reliability, reporting, and operational confidence.
+          </p>
         </ScrollReveal>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((card, index) => {

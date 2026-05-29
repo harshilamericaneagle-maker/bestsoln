@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useLayoutEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { ChevronDown, Menu, X } from "lucide-react";
@@ -28,16 +28,16 @@ export function Navbar() {
           <div className="hidden items-center gap-2 overflow-visible lg:flex">
             <NavDropdown
               label="Who We Are"
-              href="/our-story"
+              href="/who-we-are/our-story"
               menuKey="whoWeAre"
               activeMenu={activeMenu}
               setActiveMenu={setActiveMenu}
               items={navigation.whoWeAre}
-              ctaHref="/our-story"
+              ctaHref="/who-we-are/our-story"
               ctaText="Read our story"
             />
             <Link
-              href="/contact"
+              href="/lets-connect"
               className="focus-ring rounded-full px-5 py-2 text-sm font-bold text-[#190b35]/80 transition hover:bg-violet/8 hover:text-violet"
             >
               Let&apos;s Connect
@@ -94,7 +94,7 @@ function NavDropdown({
     });
   }, []);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     if (!open) return;
     updatePosition();
     window.addEventListener("resize", updatePosition);

@@ -22,7 +22,7 @@ export function BestPageShell({
           <p className="text-sm font-black uppercase tracking-[0.18em] text-violet">{eyebrow}</p>
           <h1 className="mt-5 max-w-4xl heading-hero text-balance">{title}</h1>
           <p className="mt-6 max-w-3xl text-body">{description}</p>
-          <Link href="/contact" className={twMerge(premiumButtonLayout, premiumButtonSizes.sm, "mt-8")}>
+          <Link href="/lets-connect" className={twMerge(premiumButtonLayout, premiumButtonSizes.sm, "mt-8")}>
             {site.contactLabel} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

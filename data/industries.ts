@@ -1,40 +1,40 @@
-import { Building2, HeartHandshake, Landmark, Store, Stethoscope, WalletCards } from "lucide-react";
+import { Building2, Gamepad2, HeartHandshake, ShieldCheck, Store, WalletCards } from "lucide-react";
 
 export const industries = [
   {
     slug: "fintechs",
-    title: "FinTechs",
-    description: "Infrastructure for payment products, embedded wallets, card programs, and fast-moving financial teams.",
+    title: "Fintech companies",
+    description: "Launch customizable payment products, digital wallet setups, and fast-moving card program models.",
     icon: WalletCards
   },
   {
-    slug: "saas-platforms",
-    title: "SaaS Platforms",
-    description: "Payments, onboarding, and monetization tools that sit naturally inside vertical software.",
+    slug: "program-managers",
+    title: "Program managers",
+    description: "Optimize card program issuing, back-office ledger routing, and partner-bank networks.",
     icon: Building2
   },
   {
     slug: "nonprofits",
-    title: "Nonprofits",
-    description: "Donation, pledge, event, and recurring giving experiences designed for trust and simplicity.",
+    title: "Nonprofits and faith-based organizations",
+    description: "Secure campaign donation platforms, recurring giving pages, and mobile donor interfaces.",
     icon: HeartHandshake
   },
   {
-    slug: "government",
-    title: "Government",
-    description: "Secure citizen payment workflows for fees, utilities, permits, taxes, and public services.",
-    icon: Landmark
+    slug: "gaming-operators",
+    title: "Gaming and wallet operators",
+    description: "Deploy fast DubHub virtual wallet layers, virtual card creation, and account links.",
+    icon: Gamepad2
   },
   {
-    slug: "healthcare",
-    title: "Healthcare",
-    description: "Patient-friendly payment options, statement delivery, and controlled workflows for care organizations.",
-    icon: Stethoscope
-  },
-  {
-    slug: "retail-businesses",
-    title: "Retail Businesses",
-    description: "Flexible acceptance and payout tools for commerce teams with online and operational complexity.",
+    slug: "retail-operators",
+    title: "Cannabis and retail operators",
+    description: "Connect high-volume checkout counters, cash reconciliation feeds, and retail POS software.",
     icon: Store
+  },
+  {
+    slug: "c-stores",
+    title: "C-stores and compliance-driven businesses",
+    description: "Automate CTR filing dashboard, BSA tracking, and in-store operations compliance.",
+    icon: ShieldCheck
   }
 ];

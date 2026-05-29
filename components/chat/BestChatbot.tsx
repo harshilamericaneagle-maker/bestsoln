@@ -6,13 +6,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import { MessageCircle, X } from "lucide-react";
 
 const greeting =
-  "Hi, I can help you explore BEST Financial Technologies’ payment solutions. Are you interested in card programs, Custom Donation Platforms, DubHub E-Wallet, or POS/reporting systems?";
+  "Hi, I can help you explore BEST Financial Technologies’ payment solutions. Are you interested in card programs, Custom Donation Platform, DubHub E-Wallet, or Complete Point of Sale Systems?";
 
 const quickReplies = [
   { label: "Custom Card Programs", href: "/products/custom-card-programs" },
-  { label: "Custom Donation Platforms", href: "/products/custom-donation-platforms" },
+  { label: "Custom Donation Platform", href: "/products/custom-donation-platform" },
   { label: "DubHub E-Wallet", href: "/products/dubhub-ewallet" },
-  { label: "POS & Reporting", href: "/products/pos-reporting-systems" },
+  { label: "POS Systems", href: "/products/complete-point-of-sale-systems" },
   { label: "Let’s Connect", href: "/contact" }
 ];
 
@@ -65,13 +65,13 @@ export function BestChatbot() {
 
       <button
         type="button"
-        aria-label="Open Ask BEST assistant"
+        aria-label="Open Chat Support assistant"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
         className="pointer-events-auto focus-ring inline-flex items-center gap-2 rounded-full border border-violet/20 bg-white/90 px-4 py-3 text-sm font-black text-violet shadow-[0_12px_32px_rgba(124,58,237,0.18)] backdrop-blur transition hover:border-violet/35 hover:bg-white"
       >
         <MessageCircle className="h-5 w-5" />
-        Ask BEST
+        Chat Support
       </button>
     </div>
   );

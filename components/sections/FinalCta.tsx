@@ -11,9 +11,9 @@ export function FinalCta() {
         <p className="text-sm font-black uppercase tracking-[0.18em] text-violet">Ready for any scale</p>
         <div className="mt-4 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
           <div>
-            <h2 className="max-w-3xl heading-section text-balance">Built for modern payment ecosystems.</h2>
+            <h2 className="max-w-3xl heading-section text-balance">Built for robust financial operations.</h2>
             <p className="mt-4 max-w-2xl text-body">
-              Scalable infrastructure for card programs, donation platforms, reporting systems, and digital payment
+              Scalable infrastructure for card programs, a custom donation platform, and digital wallet
               experiences.
             </p>
           </div>

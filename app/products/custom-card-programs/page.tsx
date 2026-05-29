@@ -1,34 +1,35 @@
 import { ProductDetailLayout } from "@/components/products/ProductDetailLayout";
 
-// NOTE: This slide/page is marked internally as a PLACEHOLDER because Bob still needs to work on this slide.
 export default function Page() {
   return (
     <ProductDetailLayout
       title="Custom Card Programs"
       subtitle="Card Programs with Flexibility"
-      description="Configurable card ecosystems for branded programs, loyalty, benefits, incentives, and controlled financial experiences."
-      variant="cards"
-      isDraft={false}
-      steps={[
+      description="Virtual, physical, GPR, and single-load card programs designed around flexible payment program needs."
+      builtFor={[
+        "Program managers",
+        "Fintechs",
+        "Brands",
+        "Organizations launching virtual, physical, GPR, or single-load card programs"
+      ]}
+      problem="Launching a card program requires structure, compliance awareness, bank/processor coordination, and a clear activation workflow."
+      solution="BEST helps shape the concept, prepare the program, and support the workflow needed to bring custom card programs to life."
+      result="A reliable ecosystem workflow for end-to-end card activation."
+      features={[
         {
           title: "Discuss your concept",
-          copy: "We collaborate with your team to map out and bring your physical or virtual custom card program to life."
+          copy: "We go to work to bring your card program to life."
         },
         {
-          title: "Verify and compliance-proof",
-          copy: "Our experienced compliance experts guide your program through the regulatory, banking, and processor rules."
+          title: "Compliance Proof it.",
+          copy: "Meet the team with decades in experience."
         },
         {
-          title: "Launch and scale",
-          copy: "Package your program for bank approval, connect with core networks, and launch with comprehensive reporting."
+          title: "Make it yours.",
+          copy: "Package it up for the bank and take it live."
         }
       ]}
-      highlights={[
-        "Branded card program strategy and launch planning",
-        "Loyalty, benefits, and incentive card models",
-        "Issuer and processor integration pathways",
-        "Program reporting and operational visibility"
-      ]}
+      variant="cards"
     />
   );
 }

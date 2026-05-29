@@ -9,10 +9,13 @@ export function IndustriesSection() {
   return (
     <SectionWrapper className="bg-soft">
       <ScrollReveal>
-        <p className="eyebrow-violet">Industries</p>
+        <p className="eyebrow-violet">Partnerships</p>
         <h2 className="mt-3 max-w-3xl heading-section text-balance">
-          Payment workflows for regulated, high-volume, and relationship-driven markets.
+          Who We Partner With
         </h2>
+        <p className="mt-4 max-w-3xl text-body">
+          BEST Financial Technologies works with organizations building modern payment programs, donation platforms, wallet experiences, point-of-sale systems, and compliance-focused reporting workflows.
+        </p>
       </ScrollReveal>
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {industries.map((item, index) => {

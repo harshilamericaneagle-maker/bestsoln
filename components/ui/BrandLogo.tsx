@@ -24,7 +24,7 @@ export function BrandLogo({ className, size = 44, showLabel = false }: BrandLogo
           width={width}
           height={height}
           priority
-          className="h-[42px] w-auto max-w-full object-contain object-left sm:h-[50px]"
+          className="h-[50px] w-auto max-w-full object-contain object-left sm:h-[58px]"
         />
       </span>
     );

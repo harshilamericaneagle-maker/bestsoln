@@ -17,17 +17,11 @@ export function Footer() {
               Payment infrastructure for custom card programs, digital wallets, donation platforms, POS reporting, and
               compliance-minded ecosystems.
             </p>
-            <Link
-              href={site.contactHref}
-              className="mt-5 inline-flex text-sm font-black text-violet transition hover:text-[#6d28d9]"
-            >
-              Let’s Connect
-            </Link>
           </div>
-          {/* Columns 2-4: Who We Are, Products, Let's Connect */}
+          {/* Columns 2-4: Who We Are, Solutions, Let's Connect */}
           <div className="grid gap-8 sm:grid-cols-3">
             <FooterGroup title="Who We Are" links={footerAboutLinks} />
-            <FooterGroup title="Products" links={footerProductLinks} />
+            <FooterGroup title="Solutions" links={footerProductLinks} />
             <FooterGroup title="Let’s Connect" links={footerContactLinks} />
           </div>
         </div>

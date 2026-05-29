@@ -54,7 +54,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                 Modern compliance-minded payment solutions for custom card, donation, wallet, and POS programs.
               </p>
               <Link
-                href="/contact"
+                href="/lets-connect"
                 onClick={onClose}
                 className={twMerge(
                   premiumButtonLayout,

@@ -4,10 +4,22 @@ import { useEffect } from "react";
 
 export function NewTabLinks() {
   useEffect(() => {
+    const isExternal = (url: string) => {
+      try {
+        const parsed = new URL(url, window.location.origin);
+        return parsed.origin !== window.location.origin;
+      } catch (e) {
+        return false;
+      }
+    };
+
     const applyNewTabBehavior = () => {
       document.querySelectorAll<HTMLAnchorElement>("a[href]").forEach((anchor) => {
-        anchor.target = "_blank";
-        anchor.rel = "noopener noreferrer";
+        const href = anchor.getAttribute("href");
+        if (href && isExternal(href)) {
+          anchor.target = "_blank";
+          anchor.rel = "noopener noreferrer";
+        }
       });
     };
 
@@ -15,11 +27,13 @@ export function NewTabLinks() {
       const anchor = (event.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!anchor) return;
 
-      const href = anchor.href;
+      const href = anchor.getAttribute("href");
       if (!href) return;
 
-      event.preventDefault();
-      window.open(href, "_blank", "noopener,noreferrer");
+      if (isExternal(href)) {
+        event.preventDefault();
+        window.open(anchor.href, "_blank", "noopener,noreferrer");
+      }
     };
 
     applyNewTabBehavior();

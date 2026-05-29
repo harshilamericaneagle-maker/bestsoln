@@ -13,19 +13,19 @@ export const navigation = {
   whoWeAre: [
     {
       title: "Our Story",
-      href: "/our-story",
+      href: "/who-we-are/our-story",
       description: "Experience, compliance leadership, and the BEST mission.",
       icon: Sparkles
     },
     {
       title: "Leadership Team",
-      href: "/our-story#leadership",
+      href: "/who-we-are/leadership-team",
       description: "Executive leadership and compliance-minded program guidance.",
       icon: UserRoundCheck
     },
     {
       title: "Timeline",
-      href: "/our-story#timeline",
+      href: "/who-we-are/our-story#timeline",
       description: "Explore the evolution of payment technology and the BEST road.",
       icon: Waypoints
     }
@@ -38,8 +38,8 @@ export const navigation = {
       icon: CreditCard
     },
     {
-      title: "Custom Donation Platforms",
-      href: "/products/custom-donation-platforms",
+      title: "Custom Donation Platform",
+      href: "/products/custom-donation-platform",
       description: "Digital giving flows built for trust, conversion, and donor visibility.",
       icon: HeartHandshake
     },
@@ -50,11 +50,11 @@ export const navigation = {
       icon: WalletCards
     },
     {
-      title: "POS & Reporting Systems",
-      href: "/products/pos-reporting-systems",
-      description: "Operational dashboards that connect transactions, insights, and performance.",
+      title: "Complete Point of Sale Systems",
+      href: "/products/complete-point-of-sale-systems",
+      description: "POS solutions for cannabis, retail, compliance workflows, and CTR reporting.",
       icon: BarChart3
     }
   ],
-  contact: [{ title: "Let's Connect", href: "/contact", description: "Discuss your payment ecosystem with BEST.", icon: Waypoints }]
+  contact: [{ title: "Let's Connect", href: "/lets-connect", description: "Discuss your payment ecosystem with BEST.", icon: Waypoints }]
 };

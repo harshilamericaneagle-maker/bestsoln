@@ -18,22 +18,18 @@ export function AnimatedHero() {
 
       <div className="container-px nav-clearance relative z-0 mx-auto grid min-h-[70svh] max-w-7xl grid-cols-1 items-center gap-8 pb-28 lg:grid-cols-[0.95fr_1.05fr]">
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-          <div className="inline-flex rounded-full border border-violet/20 bg-white/70 px-4 py-2 text-xs font-black uppercase tracking-[0.18em] text-violet shadow-[0_0_34px_rgba(124,58,237,0.18)] backdrop-blur">
-            Modern Payment Ecosystem
-          </div>
-          <h1 className="mt-6 heading-hero text-balance text-[#190b35]">The Convergence of Modern Payments</h1>
-          <p className="mt-5 max-w-2xl text-pretty text-body">
-            A full suite of payment platforms including custom card programs, donation platforms, custom POS systems,
-            gaming e-wallets, and compliance reporting tools under one roof.
+          <h1 className="mt-6 heading-hero text-balance text-[#190b35]">Where Modern Payment Solutions Converge</h1>
+          <p className="mt-4 text-pretty text-lg font-black text-violet sm:text-xl">
+            Built on Experience. Ready to Scale.
           </p>
-          <p className="mt-4 max-w-2xl text-pretty text-body font-semibold text-violet">
-            Built on Experience. Driven by Agility. Ready for Any Scale.
+          <p className="mt-4 max-w-xl text-pretty text-body">
+            Custom card programs, donation platforms, e-wallets, and point-of-sale systems connected through a modern payment ecosystem.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            <HeroButton href="/products" variant="solid">
-              Explore Products
+            <HeroButton href="#service-offerings" variant="solid">
+              Explore Solutions
             </HeroButton>
-            <HeroButton href="/contact" variant="glass">
+            <HeroButton href="/lets-connect" variant="glass">
               Let&apos;s Connect
             </HeroButton>
           </div>

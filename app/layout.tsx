@@ -24,7 +24,7 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Modern Payment Ecosystems`,
+    default: `${site.name} | Premium Payment Technologies`,
     template: `%s | ${site.name}`
   },
   description: site.description,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "CAMS compliance"
   ],
   openGraph: {
-    title: `${site.name} | Modern Payment Ecosystems`,
+    title: `${site.name} | Premium Payment Technologies`,
     description: site.description,
     url: site.url,
     siteName: site.name,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.variable} ${manrope.variable}`}>
-      <body className="bg-band-pink font-sans antialiased">
+      <body className="font-sans antialiased">
         <ScrollProgress />
         <NewTabLinks />
         <Navbar />

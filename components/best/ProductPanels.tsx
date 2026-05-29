@@ -13,28 +13,32 @@ const panels = [
     description: "Virtual, physical, GPR, and single-load card programs designed around flexible payment program needs.",
     href: "/products/custom-card-programs",
     accent: "from-aqua via-violet to-brand-700",
-    visual: "cards" as const
+    visual: "cards" as const,
+    cta: "Explore Card Programs"
   },
   {
-    title: "Custom Donation Platforms",
-    description: "Digital giving experiences for houses of worship, nonprofits, communication, reporting, and donor engagement.",
-    href: "/products/custom-donation-platforms",
+    title: "Custom Donation Platform",
+    description: "Built with reporting and donor engagement in mind.",
+    href: "/products/custom-donation-platform",
     accent: "from-plasma via-violet to-[#c084fc]",
-    visual: "donations" as const
+    visual: "donations" as const,
+    cta: "Explore Donation Platform"
   },
   {
     title: "DubHub E-Wallet",
-    description: "A simple wallet experience for receiving, sending, linking accounts, and creating virtual cards.",
+    description: "A simple wallet experience for receiving, sending, linking accounts, and creating virtual cards on the fly.",
     href: "/products/dubhub-ewallet",
     accent: "from-violet via-aqua to-[#7dd3fc]",
-    visual: "wallet" as const
+    visual: "wallet" as const,
+    cta: "Explore DubHub E-Wallet"
   },
   {
-    title: "POS & Reporting Systems",
-    description: "Compliance dashboards, CTR workflows, reconciliation, and operational reporting.",
-    href: "/products/pos-reporting-systems",
+    title: "Complete Point of Sale Systems",
+    description: "POS solutions for cannabis, retail, compliance workflows, and CTR reporting.",
+    href: "/products/complete-point-of-sale-systems",
     accent: "from-brand-700 via-violet to-plasma",
-    visual: "reporting" as const
+    visual: "reporting" as const,
+    cta: "Explore POS Systems"
   }
 ];
 
@@ -73,10 +77,9 @@ export function ProductPanels() {
     <section id="service-offerings" className={`${bandSectionBase} ${bandDark} pb-0 ${bandTopPad}`}>
       <div className={`${bandContentWrap} ${bandContentPad}`}>
         <div className="max-w-3xl">
-          <p className="text-sm font-black uppercase tracking-[0.18em] text-violet">Payment Products</p>
-          <h2 className="mt-4 heading-section text-balance">Explore the platforms that power modern payments.</h2>
+          <h2 className="mt-4 heading-section text-balance">Modern payment solutions built around real business needs</h2>
           <p className="mt-4 text-body">
-            Each product opens into a focused page with the context, visuals, and payment capabilities behind the offering.
+            Explore how BEST supports card programs, donation platforms, e-wallet experiences, and complete point-of-sale systems with flexible, compliance-minded infrastructure.
           </p>
         </div>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -145,7 +148,7 @@ function ProductPanelCard({ panel }: { panel: (typeof panels)[number] }) {
             <p className="mt-2 text-sm leading-6 text-[#3d3157]/70">{panel.description}</p>
             <motion.div variants={ctaVariants} className="mt-3">
               <span className="inline-flex items-center gap-2 text-sm font-black text-violet">
-                Explore product <ArrowRight className="h-4 w-4" />
+                {panel.cta} <ArrowRight className="h-4 w-4" />
               </span>
             </motion.div>
           </motion.div>

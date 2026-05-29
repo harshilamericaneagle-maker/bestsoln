@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { Heart } from "lucide-react";
 
 type MockupVariant = "cards" | "donations" | "wallet" | "reporting";
 
@@ -82,15 +83,24 @@ function MockupScreen({ variant }: { variant: MockupVariant }) {
   }
   if (variant === "donations") {
     return (
-      <motion.div className="flex flex-col items-center gap-3 p-6">
-        <motion.div className="h-16 w-16 rounded-full border-4 border-violet/25 bg-violet/10" />
+      <motion.div className="flex flex-col items-center gap-4 p-6 text-center">
+        <motion.div className="flex h-16 w-16 items-center justify-center rounded-full bg-rose-50 text-rose-500 shadow-inner">
+          <Heart className="h-7 w-7 fill-rose-500 text-rose-500 animate-pulse" />
+        </motion.div>
+        <div>
+          <p className="text-sm font-black text-[#190b35]">Support Our Mission</p>
+          <p className="text-[10px] text-[#3d3157]/60 mt-0.5">Empowering community change</p>
+        </div>
         <motion.div className="flex gap-2">
           {["$25", "$100", "$250"].map((amt) => (
-            <span key={amt} className="rounded-full border border-violet/20 bg-violet/10 px-3 py-1 text-xs font-black text-violet">
+            <span key={amt} className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-xs font-black text-rose-600 shadow-sm select-none">
               {amt}
             </span>
           ))}
         </motion.div>
+        <div className="w-full rounded-xl bg-rose-600 py-2.5 text-xs font-black text-white shadow-soft transition hover:bg-rose-700 select-none">
+          Contribute
+        </div>
       </motion.div>
     );
   }
